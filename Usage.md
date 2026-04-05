@@ -15,6 +15,6 @@
 {
     "mime": "image/jpeg",
     "description": "JPEG image data, progressive, ... "
-}
+}```
 
 - Подходит для интеграции в веб-приложения, боты и скрипты обработки файлов.
